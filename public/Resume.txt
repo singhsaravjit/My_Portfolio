@@ -1,0 +1,42 @@
+SARAVJIT SINGH
+ singh.sarav@northeastern.edu | 857-351-3295 | https://www.linkedin.com/in/saravjit-singh-7409bb1a9/ | Boston, Massachusetts
+EDUCATION
+Northeastern University                                                                                                                                                             Jan 2025 - May 2027  Master of Science, Computer Science | GPA: 4/4                                                                                                                               Boston, USA
+Coursework: Database Management Systems, Programming Design Paradigms, Algorithms, Foundations of AI, Web Development
+Birla Institute of Technology, Mesra                                                                                                                                         Jul 2017 - May 2021
+Bachelor of Engineering, Computer Science | GPA: 8.9/10                                                                                                                                 India
+Coursework: Data Structures, Design and Analysis of Algorithms, Operating Systems Programming, Digital Electronics
+
+EXPERIENCE
+
+Q3 Technologies | India                                                                                                                                                             Oct 2022 - Dec 2024 
+Software Engineer 
+Maintained and improved the Rail Help platform for 5 train operators by developing new React + .NET Core components and fixing issues, preventing interruptions across 200+ daily train schedules and improving booking reliability for 50,000+ passengers.
+Developed React + Sitecore 9.3 (MVC, .NET Core/C#, Helix) modules using JavaScript and Next.js that improved content publishing speed by 32%, increasing system performance by 25% and allowing editors to release updates to users more quickly.
+Integrated SonarQube into the development pipeline with Docker, Git, and Bitbucket, and tracked work progress in Jira, automating code quality checks, reducing defects by 20%, and cutting release cycle time by 15%.
+Altudo | India                                                                                                                                                                                Jun 2021 - Oct 2022 
+    Software Engineer 
+Led the development of the Society for Neuroscience (SFN) website using MVC and Sitecore integrations, improving content publishing speed by 20% and reducing average release time for new pages by 2 hours.
+Built a responsive Sitecore 10.2 website with React, .NET, and Typescript, reducing frontend load times by 30% and implementing WCAG accessibility standards, and increased average session duration by 18%.
+Worked with QA and product managers in the Agile team to build modules, migrate content, and deliver updates for multiple clients using Sitecore and SQL Servers, delivering 100% of projects on time.
+Nvidia | India                                                                                                                                                                                  Jan 2021 - Jun 2021
+Software Engineering Intern
+Developed a motion-adaptive deinterlacing algorithm in C++, reducing visual artifacts by 35% and improving image clarity across 4+ video processing pipelines.
+Integrated CUDA-based parallel processing into FFmpeg workflows, making video processing 3× faster and enabling 60 FPS playback, reducing latency by 50% during video rendering.
+Ran 100+ test cycles on Linux with QA to validate video processing pipelines, improving reliability by 25% and ensuring reproducible results that met broadcast video standards.
+PROJECTS
+Great Western Railway and Southwestern Railways (React, Next.js, .NET, C#)                                                                                              GWR
+Implemented REST API integrations and built backend models using .NET C#  for a railway support system used by 5 UK train operators, enabling smooth data exchange and reducing deployment errors by 25%.
+Altudo Marketing Website (Sitecore 10.2, React, .NET)                                                                                                                                     Altudo
+Built a new Sitecore 10.2 website with React and .NET, cutting load time by 30% and increasing visitor session duration by 18%.
+Campus Recruitment Management Platform (Angular, TypeScript, Cascading Style Sheets CSS, Java, Maven, MySQL)                 GitHub
+Built a campus recruitment platform with role-based dashboards for students, recruiters, and administrators, using Angular, TypeScript, CSS, and Java for the application layer, and MySQL (15+ tables, procedures, triggers) for data storage and logic. 
+C++ Search Engine Implementation (C++, Multi-threading, Data Structures)                                                                                              GitHub
+Built a text search engine in C++ with inverted indexing and TF-IDF scoring, using STL containers and object-oriented design for (indexing, querying, and ranking) to achieve O(log n) query performance with real-time text normalization, and snippet generation.
+ SKILLS & ACTIVITIES
+Languages: Python, SQL, C, C++, C#, R, HTML5, CSS3, JavaScript, React, Next.js, GraphQL, Node.js, TypeScript, Java, Golang.
+Frameworks & Libraries: REST APIs, .NET, .NET Core, MVC, Sitecore (9.3/10.2), Helix, SXA, MongoDB, Layout Service, SonarQube.
+Tools & Platforms: Git, Docker, PowerShell, Bitbucket, Jira, Linux, MySQL, SQL Server, Relational Database Design, Indexing.
+Core Competencies: Algorithms/data structures, Debugging, Object-oriented programming, Distributed software development.
+Achievement: Spotlight Award for outstanding performance in the SFN project and achieved second place in the Altudo Hackathon.
+Certification: Boxever End User, Sitecore Headless Development.

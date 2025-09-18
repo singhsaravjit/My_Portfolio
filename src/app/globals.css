@@ -3,6 +3,8 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --brand: #6e56cf; /* primary accent */
+  --brand-contrast: #ede9fe;
 }
 
 @theme inline {
@@ -19,8 +21,25 @@
   }
 }
 
+/* Support class-based dark mode via next-themes */
+.dark:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --brand: #a78bfa;
+  --brand-contrast: #0f1020;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Simple reveal-on-scroll animations */
+.reveal { opacity: 0; transform: translateY(12px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.show { opacity: 1; transform: translateY(0px); }
+
+/* Accent utilities */
+.accent { color: var(--brand); }
+.btn-primary { background: var(--brand); color: var(--brand-contrast); }
+.btn-primary:hover { filter: brightness(0.95); }

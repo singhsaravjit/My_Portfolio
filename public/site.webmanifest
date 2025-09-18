@@ -1,0 +1,12 @@
+{
+  "name": "Saravjit Singh — Portfolio",
+  "short_name": "Saravjit",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#6e56cf",
+  "icons": [
+    { "src": "/favicon.ico", "sizes": "48x48", "type": "image/x-icon" }
+  ]
+}
+
